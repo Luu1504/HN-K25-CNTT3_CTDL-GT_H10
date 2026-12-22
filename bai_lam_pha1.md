@@ -3,7 +3,7 @@
 - **Mã đề:** 10
 - **Họ tên:** Lưu Đức Anh
 - **Lớp:** CNTT3
-- **Link repository:** 
+- **Link repository:** https://github.com/Luu1504/HN-K25-CNTT3_CTDL-GT_H10
 - **Hệ điều hành (Windows/macOS):** Windows
 - **Phiên bản Python (gõ `python --version`):** Python 3.14.6
 

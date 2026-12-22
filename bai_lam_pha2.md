@@ -3,7 +3,7 @@
 - **Mã đề:** 10
 - **Họ tên:** Lưu Đức Anh
 - **Lớp:** CNTT3
-- **Link repository:** 
+- **Link repository:** https://github.com/Luu1504/HN-K25-CNTT3_CTDL-GT_H10
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** 
 https://share.gemini.google/o8j2cSN7hxo9
