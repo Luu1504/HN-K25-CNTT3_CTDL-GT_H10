@@ -4,8 +4,8 @@
 - **Họ tên:** Lưu Đức Anh
 - **Lớp:** CNTT3
 - **Link repository:** 
-- **Hệ điều hành (Windows/macOS):** WINDOW
-- **Phiên bản Python (gõ `python --version`):** 3.15
+- **Hệ điều hành (Windows/macOS):** Windows
+- **Phiên bản Python (gõ `python --version`):** Python 3.14.6
 
 ## 4.1. Phân tích độ phức tạp
 
@@ -44,5 +44,6 @@
 
 ### b) Mã làm hàm la_doi_xung lỗi
 
-```text
-la_doi_xung("ABBA")
+- **Mã gây lỗi:** `"ABBA"` (khi gọi `la_doi_xung("ABBA")`)
+- **Tên lỗi Python báo:** `IndexError: string index out of range`
+- **Nguyên nhân:** Trường hợp cơ sở chỉ kiểm tra `len(ma) == 1`, nên với chuỗi đối xứng có độ dài chẵn (như `"ABBA"`), sau các bước cắt `ma[1:-1]` chuỗi giảm về chuỗi rỗng `""` (`len(ma) == 0`); hàm không dừng ở điều kiện cơ sở mà tiếp tục truy cập `ma[0]` trên chuỗi rỗng dẫn đến lỗi `IndexError`.
